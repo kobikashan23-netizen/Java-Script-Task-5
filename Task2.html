@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let balance = 50000;
+
+while (balance > 0) {
+
+    let amount = Number(prompt("Enter Withdrawal Amount:"));
+
+    if (amount == 0) {
+        console.log("Transaction Ended");
+        break;
+    }
+    if (amount > balance) {
+        console.log("Insufficient Balance");
+    }
+    else if (amount < 0) {
+        console.log("Invalid Amount");
+    }
+    else {
+        balance = balance - amount;
+
+        console.log("Withdrawal Successful");
+        console.log("Remaining Balance: " + balance);
+    }
+}
+console.log("Final Balance: " + balance);
+</script>
+</body>
+</html>
